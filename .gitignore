@@ -1,0 +1,11 @@
+# Backups locais e artefatos de máquina
+backups/
+*.reg
+*.log
+*.exe
+*.zip
+
+# Temporários do Windows / macOS
+Thumbs.db
+Desktop.ini
+.DS_Store
