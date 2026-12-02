@@ -7,3 +7,4 @@
    - `Disable-NetAdapterPowerManagement` + `PnPCapabilities = 24` (impede desligamento por economia de energia).
    - `TcpAckFrequency = 1` e `TCPNoDelay = 1` no GUID ativo (reduz latência de pequenos pacotes / Nagle off).
    - `NetworkThrottlingIndex = 0xFFFFFFFF` e `SystemResponsiveness = 0` em `Multimedia\SystemProfile`.
+- **Resultado verificado:** link `RZ616 Wi-Fi 6E 160MHz` em `600,5 Mbps` (`PnPCapabilities = 24`, `TcpAckFrequency = 1`, `TCPNoDelay = 1`) e ping médio `1.1.1.1` de `34,6 ms` (`min 15 ms`).
